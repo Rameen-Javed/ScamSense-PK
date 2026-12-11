@@ -1,0 +1,369 @@
+id,text,label,scam_type,language,url_present,url_harmful,template_rows,has_url,has_phone,keyword_count,length,split
+1,"Congratulations! You have won PKR 500,000 in HBL Lucky Draw. Call 0300-1234567 to claim your prize. Bring your CNIC.",spam,lottery_prize_scam,english,no,,1,0,1,4,116,train
+2,"Dear Customer, your Meezan Bank account has been suspended due to suspicious activity. Verify immediately: http://meezan-secure-login.xyz",spam,bank_phishing,english,yes,yes,1,1,0,5,137,test
+3,BISP khuskhbri! Aap ko 25000 rupay ki qist mil gayi hai. Hasil karne ke liye is number par call karen: 0331-9876543,spam,BISP_government_scam,roman_urdu,no,,1,0,1,2,115,train
+4,Your JazzCash account will be blocked. Please verify your PIN at http://jazzcash-verify.com.pk-login.net immediately.,spam,mobile_wallet_phishing,english,yes,yes,1,1,0,6,117,train
+5,"Salam! Mujhe ek emergency hai. Mera phone khatam ho gaya hai. Please 500 rupay ka easyload kar dein, main kal wapis kar deta hun.",spam,easyload_scam,roman_urdu,no,,1,0,0,0,129,train
+6,HBL Bank Alert: Your ATM card has been blocked. Call 021-99999 or visit http://hbl-atm-unblock.info to reactivate.,spam,bank_phishing,english,yes,yes,1,1,0,2,114,train
+7,آپ کو پاکستان پوسٹ کی طرف سے اطلاع دی جاتی ہے کہ آپ کا پارسل ڈیلیور نہیں ہو سکا۔ فیس ادا کرنے کے لیے یہ لنک کھولیں: http://pk-post-delivery.xyz,spam,parcel_delivery_scam,urdu,yes,yes,1,1,0,0,143,train
+8,"UK Lottery Award: You have been selected as a winner of GBP 850,000. Send your name, CNIC, and address to claim. Contact: uklottery.pk@gmail.com",spam,foreign_lottery_scam,english,no,,1,1,0,4,144,train
+9,"Easypaisa Alert: Transaction of Rs.15,000 failed. Verify your account: http://easypaisa-secure.net or your account will be closed.",spam,mobile_wallet_phishing,english,yes,yes,1,1,0,3,130,train
+10,"Dear valued customer, your UBL internet banking password expires today. Update now: http://ubl-netbanking.verify-now.com",spam,bank_phishing,english,yes,yes,1,1,0,1,120,train
+11,"آپ نے Telenor Lucky Draw میں حصہ لیا تھا۔ آپ نے 1,00,000 روپے جیت لیے ہیں۔ انعام لینے کے لیے ابھی کال کریں: 0345-1122334",spam,telecom_lottery_scam,urdu,no,,1,0,1,0,120,train
+12,"Congratulations! Your SIM card has been selected for a Ufone special reward of Rs. 50,000. Reply YES to claim or visit http://ufone-reward.pk-win.xyz",spam,telecom_lottery_scam,english,yes,yes,1,1,0,2,149,test
+13,NADRA Alert: Your CNIC is expiring soon. Renew online at http://nadra-cnic-renewal.pk-gov.net to avoid penalty.,spam,government_impersonation,english,yes,yes,1,1,0,1,111,train
+14,"Bhai, yeh business opportunity dekho. Ghar baithe 50,000 rupay kamao har mahine. Sirf 5000 rupay invest karo. WhatsApp: 0311-5555666",spam,investment_fraud,roman_urdu,no,,1,0,1,0,132,train
+15,"FBR Notice: Your tax return has discrepancies. Pay Rs. 25,000 immediately or face legal action. Contact: 051-fbr-helpline.com",spam,government_impersonation,english,yes,yes,1,1,0,1,125,train
+16,Your account with Bank Alfalah has been compromised. Secure it now at http://bankalfalah-secure.xyz before it is permanently blocked.,spam,bank_phishing,english,yes,yes,1,1,0,3,133,train
+17,Zong sim band hone wali hai. Sim active rakhne ke liye apna CNIC number aur sim ka last 4 digit is number par bhejein: 0322-7654321,spam,SIM_verification_scam,roman_urdu,no,,1,0,1,2,131,train
+18,"روزگار پروگرام: حکومت پاکستان آپ کو 25,000 روپے ماہانہ دے گی۔ فارم بھریں: http://pm-rozgar-scheme.net",spam,government_impersonation,urdu,yes,yes,1,1,0,0,101,train
+19,"Islamabad se bol raha hun. Meri beti ka accident hua hai aur hospital ne 50,000 rupay advance manga hai. Please help karo. Main wapis karunga.",spam,emergency_family_scam,roman_urdu,no,,1,0,0,0,142,train
+20,"MCB Bank: Dear customer, a new device tried to log in to your account. Verify at http://mcb-login-verify.com or call 0800-MCB.",spam,bank_phishing,english,yes,yes,1,1,0,3,126,train
+21,آپ کا Easypaisa اکاؤنٹ بند ہو رہا ہے۔ ابھی تصدیق کریں: http://easypaisa-pk-verify.com,spam,mobile_wallet_phishing,urdu,yes,yes,1,1,0,1,85,train
+22,"Earn Rs. 80,000 monthly working from home with Daraz Pakistan affiliate program. No experience needed. Register: http://daraz-jobs-pk.xyz",spam,job_fraud,english,yes,yes,1,1,0,0,137,train
+23,Ufone customer: You have unused data of 10GB expiring today. Redeem now: http://ufone-freemb.net or it will be lost.,spam,telecom_phishing,english,yes,yes,1,1,0,0,116,train
+24,Online job offer: Data entry work for UK company. Earn $500/week from home. Send CV to: hiring.uk.pakistan@gmail.com,spam,job_fraud,english,no,,1,1,0,0,116,test
+25,Aapka Jazz number lucky draw mein select hua hai. 1 lakh rupay ka inam hasil karne ke liye apna naam aur CNIC bhejein.,spam,telecom_lottery_scam,roman_urdu,no,,1,0,0,2,118,train
+26,"Dear HBL user, your account login was attempted from an unknown location. Verify your identity: http://hbl-security-verify.net",spam,bank_phishing,english,yes,yes,1,1,0,2,126,train
+27,آپ کو BISP کی طرف سے خبردار کیا جاتا ہے: آپ کا اکاؤنٹ بلاک ہو گیا ہے۔ فعال کرنے کے لیے فوری رابطہ کریں: 0300-1234567,spam,BISP_government_scam,urdu,no,,1,0,1,1,116,train
+28,"Pakistan Post: Your parcel #PK98234 is held at customs. Pay clearance fee of Rs.1,200 at http://pkpost-customs-fee.xyz",spam,parcel_delivery_scam,english,yes,yes,1,1,0,0,118,train
+29,Investment opportunity: Double your money in 30 days. Halal investment guaranteed. Limited seats. WhatsApp 0333-1234567 now.,spam,investment_fraud,english,no,,1,0,1,0,124,train
+30,Leopards Courier: Your shipment LD-4521 could not be delivered. Update delivery address: http://leopards-delivery.pk-update.net,spam,parcel_delivery_scam,english,yes,yes,1,1,0,0,127,train
+31,"Bank Islami Alert: Unauthorized transaction of Rs.12,000 detected. Block immediately: http://bankislami-secure.xyz",spam,bank_phishing,english,yes,yes,1,1,0,2,114,train
+32,آپ کا TCS پارسل آپ کے پتے پر نہیں پہنچ سکا۔ ڈیلیوری کی تاریخ تبدیل کریں: http://tcs-delivery-reschedule.net,spam,parcel_delivery_scam,urdu,yes,yes,1,1,0,0,107,train
+33,"Meray bhai, main London mein phansa hun. Wallet chhori ho gaya. Please 20,000 rupay transfer karo. Wapas aa ker zaroor karunga.",spam,overseas_emergency_scam,roman_urdu,no,,1,0,0,0,127,train
+34,Fayda uthao! SBP (State Bank of Pakistan) ka special loan scheme. No collateral. Apply: http://sbp-loan-scheme.pk-gov.net,spam,loan_scam,english,yes,yes,1,1,0,1,121,train
+35,Mobilink/Jazz Alert: Your number will be deactivated in 24 hours due to bio-verification failure. Update CNIC: 0315-JAZZ-HLP,spam,SIM_verification_scam,english,no,,1,0,0,1,124,train
+36,آپ نے پاکستان کا بہترین لاٹری پروگرام جیت لیا! 5 لاکھ روپے جیتنے کی مبارک ہو۔ رابطہ: 0303-9876543,spam,lottery_prize_scam,urdu,no,,1,0,1,0,97,train
+37,"Scammer posing as FIA: Your IP was involved in cybercrime. Pay Rs.50,000 or face arrest. Call FIA helpline to settle: 0800-FIA.",spam,law_enforcement_impersonation,english,no,,1,0,0,0,127,train
+38,Attention Telenor user: Last chance to redeem 2000 free MBs before midnight! Click: http://telenor-freemb-pk.xyz,spam,telecom_phishing,english,yes,yes,1,1,0,2,112,test
+39,Apnay ghar ki WAPDA bill online check karain aur 500 rupay cashback hasil karein. Register karein: http://wapda-cashback.pk-online.xyz,spam,government_utility_scam,roman_urdu,yes,yes,1,1,0,0,134,test
+40,Urgent: Your National Bank of Pakistan account has been flagged. Verify: http://nbp-online-verify.net or visit nearest branch.,spam,bank_phishing,english,yes,yes,1,1,0,4,126,train
+41,"Hi, meeting scheduled for tomorrow at 10am in conference room B.",ham,none,english,no,,1,0,0,0,64,train
+42,Your HBL credit card statement for the month of October is now available. Log in to HBL Internet Banking at hbl.com to view.,ham,none,english,yes,no,1,1,0,0,124,test
+43,"PTCL broadband bill for October 2024: Rs. 2,400. Due date: 15 November 2024. Pay online at ptcl.com.pk",ham,none,english,yes,no,1,1,0,0,102,train
+44,Telenor: You have successfully recharged Rs.200. Your balance is Rs.215.50. Validity: 30 days.,ham,none,english,no,,1,0,0,0,94,train
+45,Daraz.pk: Your order #DZ-88234 has been shipped and will arrive within 2-3 business days.,ham,none,english,no,,1,1,0,0,89,train
+46,آپ کا بجلی کا بل 3200 روپے ہے۔ آخری تاریخ 20 نومبر ہے۔ LESCO ویب سائٹ پر آن لائن ادائیگی کریں۔,ham,none,urdu,no,,1,0,0,0,94,train
+47,Booking confirmed: Serena Hotel Islamabad. Check-in: Dec 5. Reference: SER-4521. For queries: reservations@serenahotels.com,ham,none,english,no,,1,1,0,0,123,train
+48,Aaj shaam 6 baje ghar aa jaana. Khana ready hoga. Ammi,ham,none,roman_urdu,no,,1,0,0,0,54,train
+49,"Jazz: Your Jazz Cash transaction of Rs.2,000 to 0300-XXXXXXX was successful. Balance: Rs.500.",ham,none,english,no,,1,0,0,0,93,train
+50,"Your Easypaisa transaction of Rs.5,000 to ZAIN ALI (0311-XXXXXXX) is complete. TID: EP-921834.",ham,none,english,no,,1,0,0,1,94,train
+51,Luxury apartment for sale in DHA Phase 6 Lahore. 10 marla. 3 bedrooms. Serious buyers contact: 0321-1234567,ham,none,english,no,,1,0,1,0,107,train
+52,Kal university mein test hai. Notes share kar dena please.,ham,none,roman_urdu,no,,1,0,0,0,58,train
+53,PEMRA: Public Notice - Frequency allocation results are now available at pemra.gov.pk,ham,none,english,yes,no,1,1,0,0,85,train
+54,"Your UBL Ameen account profit for Q3: Rs. 3,450. Log in to UBL Digital for full statement.",ham,none,english,no,,1,0,0,1,90,train
+55,Zong: You have used 80% of your monthly data bundle. Top up now at myzong.com.pk,ham,none,english,yes,no,1,1,0,0,80,test
+56,"Meeting reminder: Board of Directors meeting on Friday, Nov 10, 2 PM. Venue: Head Office, Karachi.",ham,none,english,no,,1,0,0,0,98,train
+57,آپ کی درخواست کی گئی CNIC تجدید کی درخواست موصول ہو گئی ہے۔ ریفرنس نمبر: 1234-NADRA,ham,none,urdu,no,,1,0,0,1,83,train
+58,Amazon UK: Your order has been dispatched. Tracking: GB-192834. Estimated delivery: Nov 12-15.,ham,none,english,no,,1,0,0,0,94,train
+59,Internship opportunity at Systems Limited Lahore. Computer Science students apply at sl.com.pk/careers,ham,none,english,yes,no,1,1,0,0,102,train
+60,Eid Mubarak to you and your family! May Allah's blessings be with you.,ham,none,roman_urdu,no,,1,0,0,0,70,train
+61,آپ کا HBL اکاؤنٹ بند ہونے والا ہے۔ فوری طور پر اس لنک پر جائیں: http://hbl-verify.pk-login.xyz,spam,bank_phishing,urdu,yes,yes,1,1,0,0,94,train
+62,Congratulations! You've been shortlisted for a job in Saudi Arabia. Salary: SAR 5000/month. Send passport copy to hr.ksa.pk@gmail.com,spam,job_fraud,english,no,,1,1,0,0,133,train
+63,Aap ki Benazir Income Support qist rok di gayi hai. Apna CNIC aur number bhejein is par: 0334-6677889,spam,BISP_government_scam,roman_urdu,no,,1,0,1,2,101,train
+64,"Dubai job alert: Hotel staff required urgently. No experience needed. Salary AED 3000. Apply fee Rs.10,000. Call: 0312-3456789",spam,job_fraud,english,no,,1,0,1,0,126,train
+65,آپ کا پاسپورٹ جاری ہو گیا ہے۔ ڈاؤن لوڈ کریں: http://passport-pk-download.net,spam,government_impersonation,urdu,yes,yes,1,1,0,0,76,train
+66,Special offer: Earn Rs.500 per survey. Work from home. Register: http://surveys-pak-earn.com,spam,online_earning_scam,english,yes,yes,1,1,0,0,92,train
+67,Ufone: CONGRATULATIONS! Your number has been chosen. Win a Honda CD-70. Call 0336-9988776 within 24 hours.,spam,telecom_lottery_scam,english,no,,1,0,1,0,106,train
+68,"آپ کے بینک اکاؤنٹ سے 15,000 روپے کا غیر مجاز لین دین ہوا ہے۔ روکنے کے لیے فوری کلک کریں: http://mcb-fraud-block.xyz",spam,bank_phishing,urdu,yes,yes,1,1,0,0,115,train
+69,Limited time: Get loan of Rs. 5 lakh from private lender. No bank account needed. WhatsApp: 0341-8877665,spam,loan_scam,english,no,,1,0,1,2,104,train
+70,PTCL Lucky Customer: You won a free broadband connection for 1 year. Confirm: http://ptcl-free-offer.net,spam,telecom_lottery_scam,english,yes,yes,1,1,0,2,104,train
+71,Mera naam Rubina hai. Main BISP worker hun. Aap ki qist ruki hui hai. 200 rupay fees de kar release karwa sakte hain.,spam,BISP_government_scam,roman_urdu,no,,1,0,0,1,117,train
+72,"Bitcoin investment Pakistan: Turn Rs.10,000 into Rs.1,00,000 in 7 days. Proven results. Telegram: @cryptopak",spam,investment_fraud,english,no,,1,0,0,0,108,test
+73,آپ کا SIM کارڈ بند ہو جائے گا۔ بایومیٹرک تصدیق کے لیے اپنا CNIC نمبر بھیجیں: 0312-7654321,spam,SIM_verification_scam,urdu,no,,1,0,1,1,89,test
+74,Rozan Foundation is hiring social workers in KPK. Send CV to hr@rozanfoundation.org,ham,none,english,no,,1,1,0,0,83,test
+75,Your Daraz.pk return request #RT-44123 has been approved. Refund will be processed in 3-5 working days.,ham,none,english,no,,1,1,0,0,103,test
+76,"KESC/K-Electric bill for November: Rs.4,200. Last date: Dec 5. Pay at any bank or kelectric.com.pk",ham,none,english,yes,no,1,1,0,1,98,train
+77,Aaj office late aa raha hun. Traffic mein phas gaya hun. 30 minutes ki der ho gi.,ham,none,roman_urdu,no,,1,0,0,0,81,train
+78,Congratulations on completing ACCA P1 exam. Your result will be available at accaglobal.com on December 10.,ham,none,english,yes,no,1,1,0,0,107,train
+79,Bata Shoes Pakistan: New winter collection is now available at all outlets and bata.com.pk,ham,none,english,yes,no,1,1,0,0,90,train
+80,آپ کی گاڑی کی انشورنس کی تجدید کی تاریخ 30 نومبر ہے۔ تجدید کے لیے adamjee.com پر جائیں۔,ham,none,urdu,yes,no,1,1,0,0,87,train
+81,"Salary has been credited to your Habib Metro account. Amount: Rs.85,000. Date: Nov 1, 2024.",ham,none,english,no,,1,0,0,1,91,train
+82,Pakistan Medical Commission: Registration renewal deadline is December 31. Visit pmc.gov.pk,ham,none,english,yes,no,1,1,0,0,91,train
+83,App update available for Jazz World app. Update now for new features and security patches.,ham,none,english,no,,1,0,0,0,90,train
+84,"Lahore: Thank you for paying your WASA bill of Rs.1,800. Receipt No: WS-992341",ham,none,english,no,,1,0,0,0,78,train
+85,"Test result ready. Blood group: B+, CBC: Normal. Report available at lab. Dr. Khurram Clinic",ham,none,english,no,,1,0,0,0,92,train
+86,Earn dollars online: Join our MLM network. Recruit 5 friends and earn $1000/month. Training provided.,spam,MLM_pyramid_scam,english,no,,1,0,0,0,101,test
+87,اپنے دوستوں کو refer کریں اور 500 روپے کمائیں۔ آج ہی join کریں: http://referearncash.pk-join.net,spam,MLM_pyramid_scam,urdu,yes,yes,1,1,0,0,96,train
+88,"FIA Cybercrime Wing: Your computer was used for illegal activities. Pay fine Rs.30,000 or get arrested. Call: 051-FIA-CY.",spam,law_enforcement_impersonation,english,no,,1,0,0,0,121,train
+89,"Dear winner, UNICEF Pakistan has selected you for a Rs.2,00,000 relief grant. Send CNIC to confirm: unicef.pk.grant@gmail.com",spam,charity_impersonation_scam,english,no,,1,1,0,2,125,train
+90,Aap ki SIM band ho rahi hai. PTA regulations ke tehat CNIC verification zaroori hai. Abhi karein: 0311-SIM-VRFY,spam,SIM_verification_scam,roman_urdu,no,,1,0,0,2,111,train
+91,آپ کے نام پر ایک نیا بینک اکاؤنٹ کھولا گیا ہے۔ اگر آپ نے نہیں کھولا تو فوراً کلک کریں: http://nbp-fraud-alert.xyz,spam,bank_phishing,urdu,yes,yes,1,1,0,0,113,test
+92,"Congratulations from Mobilink Foundation! You qualify for a Rs.1,00,000 scholarship. Send academic docs to: scholarship.jazz@gmail.com",spam,educational_scam,english,no,,1,1,0,0,134,train
+93,"آپ نے Amazon UK Lucky Draw جیتا! £10,000 حاصل کریں۔ اپنا نام، CNIC اور بینک تفصیلات بھیجیں۔",spam,foreign_lottery_scam,urdu,no,,1,0,0,1,91,train
+94,"Loan offer: Get Rs.5,00,000 personal loan from our private finance company. Low markup. Apply now: http://private-loan-pk.net",spam,loan_scam,english,yes,yes,1,1,0,0,125,test
+95,Kisi ne apni beti ki shaadi ki liye paisa manga hai. BISP se help nahi mili. Please 5000 rupay madad karen. Allah aap ko ajar de ga.,spam,charity_impersonation_scam,roman_urdu,no,,1,0,0,2,132,train
+96,TCS Courier: Your parcel TCS-88712 arrived but delivery address incomplete. Update: http://tcs-track-pk.net/update,spam,parcel_delivery_scam,english,yes,yes,1,1,0,0,114,train
+97,"آپ کے JazzCash اکاؤنٹ میں 25,000 روپے جمع ہوئے ہیں۔ تصدیق کریں: http://jazzcash-account-verify.xyz",spam,mobile_wallet_phishing,urdu,yes,yes,1,1,0,1,98,train
+98,Roshan Digital Account holders: Special profit rate of 8%. Open now at https://www.nbp.com.pk,ham,none,english,yes,no,1,1,0,1,93,train
+99,Pakistan Army Jobs 2024: Apply for civilian posts at joinpakarmy.gov.pk by December 31.,ham,none,english,yes,no,1,1,0,0,87,train
+100,آج نماز جمعہ کا وقت دوپہر 1:15 بجے ہے۔ مسجد کمیٹی,ham,none,urdu,no,,1,0,0,0,49,train
+101,Islamabad Electric Supply: Load shedding schedule for November. Zone-wise details at iesco.com.pk,ham,none,english,yes,no,1,1,0,0,97,train
+102,SZABIST Karachi: Admission open for Spring 2025. Apply at szabist.edu.pk,ham,none,english,yes,no,1,1,0,0,72,train
+103,GIFT: Your Samsung Galaxy S24 is ready to be shipped! Confirm delivery address: http://samsung-pk-free.xyz/confirm,spam,product_giveaway_scam,english,yes,yes,1,1,0,0,114,train
+104,Online Quran tutor available. Female students preferred. Contact: 0300-8877665. Flexible timings.,ham,none,english,no,,1,0,1,0,97,test
+105,آپ کا PCB (پاکستان کرکٹ بورڈ) میچ ٹکٹ بک ہو گئی ہے۔ تفصیلات کے لیے pcb.com.pk کا دورہ کریں۔,ham,none,urdu,yes,no,1,1,0,0,91,train
+106,Please send your OTP code to verify Easypaisa account recovery. Our agent needs it to restore your wallet.,spam,OTP_theft_scam,english,no,,1,0,0,4,106,train
+107,Aap ka OTP code share karein. Main Ufone helpdesk se bol raha hun. Account verify karna hai warna band ho jayega.,spam,OTP_theft_scam,roman_urdu,no,,1,0,0,4,113,test
+108,آپ کا OTP کوڈ ہمارے ساتھ شیئر کریں۔ ہم HBL کسٹمر سروس سے ہیں اور آپ کا اکاؤنٹ محفوظ کر رہے ہیں۔,spam,OTP_theft_scam,urdu,no,,1,0,0,1,95,test
+109,Real estate investment: Plot in Bahria Town Phase 8. Low installments. Contact: 0333-BAHRIA-PK,ham,none,english,no,,1,0,0,0,94,train
+110,Your Askari Bank fixed deposit has matured. Contact your branch or call 111-000-787.,ham,none,english,no,,1,0,0,1,84,train
+111,Work from home: Earn Rs. 2000 daily by liking YouTube videos and Instagram posts. Register: http://earn-pk-daily.com,spam,social_media_earning_scam,english,yes,yes,1,1,0,0,116,train
+112,Ghar baithe paise kamao: Instagram aur Facebook ki posts ko like karo aur 3000 rupay roz kamao. Join: http://likeearn.pk,spam,social_media_earning_scam,roman_urdu,yes,yes,1,1,0,0,120,train
+113,آن لائن کام: یوٹیوب ویڈیوز کو لائک کریں اور روزانہ 2500 روپے کمائیں۔ ابھی رجسٹر کریں: http://yt-earn-pakistan.com,spam,social_media_earning_scam,urdu,yes,yes,1,1,0,0,113,train
+114,Attention: Your Askari Bank account linked to CNIC 3520X-XXXXXXX-X has been flagged for fraud. Call 0800-FRAUD.,spam,bank_phishing,english,no,,1,0,0,3,111,train
+115,Apko inform kiya jata hai ke aap ka Meezan Bank account hack ho gaya hai. Fori taur par apna password change karein: http://meezanbank-resetpw.xyz,spam,bank_phishing,roman_urdu,yes,yes,1,1,0,4,146,train
+116,آپ کا پاسپورٹ آفس نے آپ کی درخواست مسترد کر دی۔ مزید معلومات کے لیے یہاں کلک کریں: http://passport-appeal-pk.net,spam,government_impersonation,urdu,yes,yes,1,1,0,0,112,train
+117,Sehat Sahulat Program: Aap ko 7.5 lakh rupay ka free ilaj milega. Register hone ke liye apna CNIC bhejein.,spam,government_impersonation,roman_urdu,no,,1,0,0,2,106,train
+118,"FBR: You are eligible for a tax refund of Rs.18,000. Claim it here: http://fbr-tax-refund.pk-claim.xyz",spam,government_impersonation,english,yes,yes,1,1,0,1,102,train
+119,آپ کو وزیراعظم یوتھ پروگرام کی طرف سے لیپ ٹاپ دیا جائے گا۔ رجسٹریشن کریں: http://pm-laptop-register.xyz,spam,government_impersonation,urdu,yes,yes,1,1,0,0,103,train
+120,Pakistan Railways: Your ticket PIA-RAIL-112 is confirmed for Nov 15. Lahore to Karachi. Seat: 22A. PNR: 4421,ham,none,english,no,,1,0,0,0,108,train
+121,PTCL broadband is experiencing outage in your area. Our team is working to restore service. ETA: 2 hours. -PTCL Support,ham,none,english,no,,1,0,0,0,119,train
+122,"Agri loan approved from Zarai Taraqiati Bank. Amount: Rs.2,00,000. Report to branch within 7 days.",ham,none,english,no,,1,0,0,1,98,train
+123,"Ahmed, tumhari order A.k textile se ship ho gayi. Tracking number: AKT-22341. 3-4 din mein pohanch jayegi.",ham,none,roman_urdu,no,,1,0,0,0,106,train
+124,PIA Flight PK-301: Departure Nov 12 at 08:00. Gate: B7. Check-in closes at 06:30. Have a safe journey.,ham,none,english,no,,1,0,0,0,102,train
+125,آپ کی میٹرک امتحان کی تاریخیں جاری ہو گئی ہیں۔ تفصیلات کے لیے BISE کی ویب سائٹ وزٹ کریں۔,ham,none,urdu,no,,1,0,0,0,88,train
+126,Freelancing course available in Peshawar. Learn Fiverr & Upwork. Enroll: digitalpak.edu.pk,ham,none,english,yes,no,1,1,0,0,90,train
+127,Aap ke bijli meter ki reading li jaa rahi hai. Darvaza khula rakhein. -PESCO,ham,none,roman_urdu,no,,1,0,0,0,76,test
+128,Karachi: Road closed near Shahrae Faisal due to construction. Please use alternate route via University Road.,ham,none,english,no,,1,0,0,0,109,train
+129,"Dear Subscriber, Warid has merged with Jazz. Your number has been automatically transferred. No action needed.",ham,none,english,no,,1,0,0,0,110,test
+130,EOBI pensioners: Pension payment for November will be available from Nov 5. Visit your designated bank.,ham,none,english,no,,1,0,0,1,103,train
+131,"Job vacancy: Female accountant required in Lahore. Salary Rs.40,000-50,000. Email CV: jobs@companyname.pk",ham,none,english,no,,1,1,0,0,105,test
+132,Lucky Draw Notice: Mobilink 4G launch lucky draw. Prize: Toyota Corolla. Winner: 0311-XXXX. Claim: 0303-9988776,spam,telecom_lottery_scam,english,no,,1,0,1,3,111,train
+133,Mubarak ho! Aap Telenor ki 10th anniversary draw ke winner hain. Gari lene ke liye confirm karein: 0315-1234567,spam,telecom_lottery_scam,roman_urdu,no,,1,0,1,1,111,train
+134,آپ کا نمبر Zong Lucky Winner میں منتخب ہوا۔ Nokia موبائل جیتنے کے لیے فوری کال کریں: 0320-8877665,spam,telecom_lottery_scam,urdu,no,,1,0,1,1,97,test
+135,Easyload bhejo please. Ghar mein emergency aa gayi hai. Ammi ki tabiyat kharab hai. Rs. 1000 kar do yaar.,spam,easyload_scam,roman_urdu,no,,1,0,0,0,105,train
+136,"Hi, I'm Captain Rizwan from PAF. I need to transfer $25,000 out of Pakistan. You'll get 30% commission. Confidential please.",spam,advance_fee_fraud_419,english,no,,1,0,0,0,124,train
+137,Main overseas Pakistani hun. Mujhe apne property ki sale ke liye aik trustworthy agent chahiye. 15 lakh ka hissa milega.,spam,advance_fee_fraud_419,roman_urdu,no,,1,0,0,0,120,train
+138,"آپ کا نمبر PTCL کی ملین ڈالر لاٹری میں جیت گیا! $1,000,000 کے لیے آج ہی رابطہ کریں: ptcl.lucky@yahoo.com",spam,telecom_lottery_scam,urdu,no,,1,1,0,0,104,train
+139,Wholesale clothing available: branded suits 50% off. WhatsApp: 0333-7777888. COD available in all Pakistan.,ham,none,roman_urdu,no,,1,0,1,0,107,train
+140,"Ali, your salary slip for October is attached. Login to HRMS portal at hrms.company.pk to download payslip.",ham,none,english,yes,no,1,1,0,0,107,test
+141,OGDCL hiring engineers 2024. Apply online at ogdcl.com. Last date: Nov 30.,ham,none,english,yes,no,1,1,0,0,74,train
+142,"Your SSGC gas bill: Rs.3,800. Due date: Nov 25. Pay online at ssgc.com.pk or any bank.",ham,none,english,yes,no,1,1,0,1,86,train
+143,Kal meeting 11 baje hai. Accounts department wale zaroor aain. Agenda bhi bheja hai.,ham,none,roman_urdu,no,,1,0,0,0,84,test
+144,آج دوپہر کا کھانا گھر پر ہے۔ جلدی آ جاؤ۔ امی نے بریانی بنائی ہے۔,ham,none,urdu,no,,1,0,0,0,64,test
+145,"Your Daraz seller account earnings of Rs.15,000 have been transferred to your JazzCash wallet.",ham,none,english,no,,1,0,0,2,94,train
+146,URGENT: Smishing alert: We noticed your SIM was used for illegal activity. To avoid arrest call: 0311-FIA-HELP,spam,law_enforcement_impersonation,english,no,,1,0,0,1,110,train
+147,"آپ کے خلاف FIA میں کیس درج ہو گیا ہے۔ بچاؤ کے لیے ابھی 50,000 روپے ادا کریں: http://fia-pk-case.net",spam,law_enforcement_impersonation,urdu,yes,yes,1,1,0,0,99,test
+148,Crypto trading Pakistan: 200% profit in 2 weeks. Telegram group link: http://t.me/cryptopak_official,spam,investment_fraud,english,yes,yes,1,1,0,1,100,train
+149,Aik crore rupay ki property scam expose! Invest karo iss scheme mein aur double karo apni kamai: http://inv-double-pk.com,spam,investment_fraud,roman_urdu,yes,yes,1,1,0,0,121,train
+150,آپ کو سرمایہ کاری کا بہترین موقع مل رہا ہے۔ 30 دنوں میں دوگنا منافع: http://profit-invest-pk.net,spam,investment_fraud,urdu,yes,yes,1,1,0,0,96,train
+151,Shadi.com: New rishta proposals received for your profile. Log in to view matches at shadi.com,ham,none,english,yes,no,1,1,0,0,94,train
+152,Free eye checkup camp at Al-Shifa Eye Hospital Rawalpindi. Date: Nov 15. Timing: 9am-1pm. Bring CNIC.,ham,none,english,no,,1,0,0,2,101,train
+153,"Your Careem ride to Airport is confirmed. Driver: Kamran, Toyota Corolla, ETA 10 mins. Track: careem.com",ham,none,english,yes,no,1,1,0,0,104,train
+154,Rozana ghar baith ker 2000 rupay kamao YouTube videos dekh kar. Registration: http://yt-view-pk.xyz,spam,social_media_earning_scam,roman_urdu,yes,yes,1,1,0,0,99,train
+155,آن لائن کاروبار شروع کریں۔ ہم آپ کو Amazon FBA پر تربیت دیں گے۔ کورس فیس: صرف 5000 روپے: http://amzfba-pk-train.com,spam,educational_scam,urdu,yes,yes,1,1,0,0,115,train
+156,Phishing: Your Inbox - This message was blocked as spam. Re-enable: http://webmail-pk-login.net,spam,email_phishing,english,yes,yes,1,1,0,1,95,train
+157,آپ کا ای میل اکاؤنٹ بند ہو رہا ہے۔ لاگ ان کریں: http://gmail-pk-reactivate.xyz,spam,email_phishing,urdu,yes,yes,1,1,0,0,78,train
+158,Action required: Your Outlook account mailbox is full. Free up space: http://outlook-pk-storage.net,spam,email_phishing,english,yes,yes,1,1,0,2,99,train
+159,"Meri company Dubai mein hai. Aap ke liye visa aur job ready hai. Sirf processing fee 15,000 rupay chahiye.",spam,job_fraud,roman_urdu,no,,1,0,0,0,106,test
+160,"Job offer: Factory worker required in Malaysia. Visa + ticket provided. Processing fee: Rs.50,000 only.",spam,job_fraud,english,no,,1,0,0,0,103,train
+161,"آپ کو سعودی عرب میں گھریلو ملازمت کی پیشکش ہے۔ تنخواہ 30,000 روپے ماہانہ۔ ویزا فیس: 25,000 روپے",spam,job_fraud,urdu,no,,1,0,0,0,95,test
+162,"NADRA e-Sahulat: Dear citizen, your NIC bio-verification is pending. Complete at http://nadra-bioverify.pk-gov.net",spam,government_impersonation,english,yes,yes,1,1,0,0,114,train
+163,آپ کا پاسپورٹ تیار ہو گیا ہے۔ لینے سے پہلے آن لائن فیس ادا کریں: http://passport-fee-pk.net,spam,government_impersonation,urdu,yes,yes,1,1,0,0,91,train
+164,SIM verification notice from PTA: Your SIM does not meet biometric requirements. Verify or lose service: http://pta-sim-verify.xyz,spam,SIM_verification_scam,english,yes,yes,1,1,0,1,130,test
+165,"Ufone POSTPAID: Your bill of Rs.2,800 is now due. Pay at ufone.com or any bank. Due: Nov 20.",ham,none,english,yes,no,1,1,0,1,92,test
+166,KEMU Lahore: MBBS admissions 2024. Merit list available at kemu.edu.pk,ham,none,english,yes,no,1,1,0,0,70,train
+167,Jazz: Your internet package of 5GB has been activated. Valid: 30 days. Enjoy browsing!,ham,none,english,no,,1,0,0,0,86,train
+168,"Bhai shadi ki party mein aana mat bhoolo. 5 November ko Gulshan-e-Ravi, Lahore.",ham,none,roman_urdu,no,,1,0,0,0,79,train
+169,آپ کا میڈیکل رپورٹ تیار ہے۔ لیبارٹری سے لے لیں۔ Agha Khan Hospital Karachi,ham,none,urdu,no,,1,0,0,0,74,train
+170,Shan Foods: Win a trip to Maldives! Participate in our lucky draw. Buy any Shan product and SMS product code to 8888.,ham,none,english,no,,1,0,0,0,117,train
+171,Urgent: Your MCB bank mobile app OTP is 834712. Never share this OTP with anyone.,ham,none,english,no,,1,0,0,3,81,train
+172,PTCL DSL issue resolved in DHA Lahore. Service restored. Thank you for your patience.,ham,none,english,no,,1,0,0,0,85,train
+173,Please review and sign the attached company NDA document before Monday. - HR Department,ham,none,english,no,,1,0,0,0,87,test
+174,Kal sehri ka waqt 5:12 AM hai. Aur iftar 6:47 PM. Ramadan Mubarak! -Ruet-e-Hilal Committee,ham,none,roman_urdu,no,,1,0,0,0,90,train
+175,NESCOM is hiring engineers and scientists. Apply at nescom.org.pk. Deadline: Dec 15.,ham,none,english,yes,no,1,1,0,0,84,train
+176,Crypto scam: Double your Bitcoin in 24 hours. Send 0.01 BTC and receive 0.02 BTC back. Trust us: http://btc-double-pk.com,spam,investment_fraud,english,yes,yes,1,1,0,0,121,train
+177,آپ کا بینک اکاؤنٹ ہیک ہو گیا۔ فوری طور پر اپنے ATM کارڈ کا نمبر اور پن ہمیں بھیجیں: 0333-BANK-SEC,spam,bank_phishing,urdu,no,,1,0,0,1,97,train
+178,ATM card naya aaya hai. Activate karne ke liye apna 16 digit card number aur CVV is number par bhejein: 0315-ATM-ACT,spam,bank_phishing,roman_urdu,no,,1,0,0,0,116,train
+179,PMT score verified. You are eligible for BISP under Ehsaas Program. To activate grant call: 0345-EHSAAS,spam,BISP_government_scam,english,no,,1,0,0,2,103,train
+180,Ehsaas Kafalat program mein aap register hain. 2000 rupay ki qist lene ke liye CNIC aur number bhejein.,spam,BISP_government_scam,roman_urdu,no,,1,0,0,2,103,train
+181,آپ احساس کفالت پروگرام میں رجسٹرڈ ہیں۔ قسط وصول کرنے کے لیے اپنا شناختی کارڈ اور فون نمبر بھیجیں: 0303-2233445,spam,BISP_government_scam,urdu,no,,1,0,1,0,110,train
+182,Security alert: Someone tried to access your Gmail account from Lahore. Verify: http://google-verify-pk.xyz,spam,email_phishing,english,yes,yes,1,1,0,2,107,train
+183,آپ کے یوٹیوب چینل کو monetize کرنے کے لیے ابھی ہمیں 3000 روپے بھیجیں اور 24 گھنٹے میں اپنا چینل monetize کریں۔,spam,online_earning_scam,urdu,no,,1,0,0,0,110,train
+184,Whatsapp Gold version download karo. Extra features aur privacy ke sath. Link: http://whatsapp-gold-pk.net,spam,malware_distribution,roman_urdu,yes,yes,1,1,0,1,106,train
+185,آپ کا WhatsApp بند ہو رہا ہے۔ پریمیم ورژن ابھی ڈاؤن لوڈ کریں: http://whatsapp-premium-pak.com,spam,malware_distribution,urdu,yes,yes,1,1,0,0,93,train
+186,Free Netflix subscription for 1 year! Pakistan offer. Claim at: http://netflix-free-pk.xyz,spam,subscription_phishing,english,yes,yes,1,1,0,2,90,train
+187,آپ کو مفت نیٹ فلکس اکاؤنٹ ملا ہے۔ یہاں کلک کریں: http://pk-netflix-free.net,spam,subscription_phishing,urdu,yes,yes,1,1,0,0,75,test
+188,Naya phone mil raha hai muft. Sirf delivery charges 500 rupay dene hain. Apply: http://free-phone-pak.com,spam,product_giveaway_scam,roman_urdu,yes,yes,1,1,0,0,105,train
+189,آپ نے Samsung Galaxy کا فری گفٹ حاصل کیا! ڈیلیوری کے لیے صرف 1000 روپے ادا کریں: http://samsung-gift-pk.net,spam,product_giveaway_scam,urdu,yes,yes,1,1,0,0,107,train
+190,PMC NLE result 2024: Pass/Fail list at pmcexam.com.pk Check your roll number.,ham,none,english,yes,no,1,1,0,0,77,test
+191,Tum ne mujhse baat karni chhod di. Ek baar call karo please. Mujhe teri zaroorat hai. Tumhari dost Sara,ham,none,roman_urdu,no,,1,0,0,0,103,train
+192,Shipping update: DHL Worldwide Parcel #DHL-7743 cleared customs. Delivery expected Nov 18 in Karachi.,ham,none,english,no,,1,0,0,0,101,train
+193,"Power outage scheduled Nov 14, 8AM-4PM in Johar Town Lahore for maintenance. -LESCO",ham,none,english,no,,1,0,0,0,83,train
+194,"Your Wateen broadband bill Rs.1,500 is due. Pay via JazzCash, Easypaisa or bank transfer. Account: WT-1234.",ham,none,english,no,,1,0,0,4,107,train
+195,آپ کی درخواست کامیابی سے جمع ہو گئی۔ انٹرویو کی تاریخ بعد میں مطلع کی جائے گی۔ National Highway Authority,ham,none,urdu,no,,1,0,0,0,105,train
+196,Become a Fiverr expert in 30 days. Join our Peshawar-based digital skills bootcamp. Register at digitalpeshawar.org,ham,none,english,yes,no,1,1,0,0,115,train
+197,Scam call warning: Fraudsters posing as bank employees are requesting ATM PIN. Never share your PIN. Stay Safe. -HBL,ham,none,english,no,,1,0,0,2,116,train
+198,New fraud alert from PTA: Citizens are being targeted through fake parcel delivery SMS with malicious links. Report to 9000.,ham,none,english,no,,1,0,0,0,124,train
+199,Caution: Fake BISP agents are contacting citizens demanding fees. BISP never charges fees. Report fraud: 0800-BISP,ham,none,english,no,,1,0,0,1,114,train
+200,سائبر کرائم ونگ کی تنبیہ: آن لائن فراڈ کی اطلاع دیں۔ ہیلپ لائن: 9911 یا fia.gov.pk,ham,none,urdu,yes,no,1,1,0,0,82,train
+201,Earn Rs.3000 daily with our affiliate marketing program. No investment needed. Visit: http://affiliate-earn-pk.com,spam,online_earning_scam,english,yes,yes,1,1,0,0,114,test
+202,آن لائن کاروبار: گھر بیٹھے روزانہ 5000 روپے کمائیں۔ کوئی سرمایہ کاری نہیں: http://ghar-baithe-kamai.net,spam,online_earning_scam,urdu,yes,yes,1,1,0,0,103,train
+203,Ghar baithe 100 dollar roz kamao. Koi experience nahi chahiye. Sirf signup karo: http://dollar-earn-pk.xyz,spam,online_earning_scam,roman_urdu,yes,yes,1,1,0,0,106,test
+204,"Your Askari Bank debit card has been used for online purchase of Rs.28,000. If not you, call: 051-1234567",ham,none,english,no,,1,0,0,1,105,train
+205,"Marhaba Airlines ticket for Umrah confirmed. Dep: Nov 20, Jeddah. PNR: MR-4412. Check-in: 4 hrs prior.",ham,none,english,no,,1,0,0,0,102,train
+206,آپ کی گاڑی کا ٹوکن ٹیکس جمع کرانا ضروری ہے۔ آخری تاریخ 31 دسمبر ہے۔ excise.punjab.gov.pk پر ادا کریں۔,ham,none,urdu,yes,no,1,1,0,0,101,test
+207,Multan ka naya residential project. 5 marla plot sirf 25 lakh mein. Contact: 061-XXXX for site visit.,ham,none,roman_urdu,no,,1,0,0,0,101,test
+208,Urgent bank call: Your Allied Bank account will be closed unless you update KYC. Visit branch with CNIC.,ham,none,english,no,,1,0,0,4,104,train
+209,Scam: Fake HBL agent asking for your HBL Konnect PIN. HBL will never ask for your PIN. Stay alert.,ham,none,english,no,,1,0,0,1,98,train
+210,Security tip: Never click on links in unsolicited messages. Report spam at PTA helpline 0800-55055. -Jazz,ham,none,english,no,,1,0,0,1,105,train
+211,"Attock Petroleum Ltd: New fuel price effective Nov 1. Petrol: Rs.280/liter, Diesel: Rs.275/liter",ham,none,english,no,,1,0,0,0,96,test
+212,"Dear parent, your child's result card for class 9 is ready. Collect from school on Nov 20.",ham,none,english,no,,1,0,0,0,90,train
+213,آپ کا ٹیوشن فیس کا وقت گزر گیا۔ براہ کرم فوری ادائیگی کریں۔ اکیڈمی انتظامیہ,ham,none,urdu,no,,1,0,0,0,75,train
+214,"Free medical camp in Swat. Eye, dental, and general checkup. Nov 17-18, 9AM-3PM. Near Saidu Hospital.",ham,none,roman_urdu,no,,1,0,0,1,101,train
+215,آج رات بارش کا امکان ہے۔ گھر میں رہنے کی کوشش کریں۔ محکمہ موسمیات پاکستان,ham,none,urdu,no,,1,0,0,0,73,train
+216,Order from Foodpanda confirmed. Your meal from KFC will arrive in 35 minutes. Rider: Ali. Track order.,ham,none,english,no,,1,0,0,0,102,train
+217,Kal assignment jama karni hai. Extra time nahi milega. Professor Saab,ham,none,roman_urdu,no,,1,0,0,0,69,train
+218,Bhai yaar kal match dekhne chalein ge? Karachi kings vs Lahore qalandars. PSL 2024.,ham,none,roman_urdu,no,,1,0,0,0,83,test
+219,آپ کا درخواست فارم موصول ہو گیا۔ انٹرویو کی تاریخ اگلے ہفتے مطلع کی جائے گی۔ National Testing Service,ham,none,urdu,no,,1,0,0,0,101,train
+220,Electricity meter tampering detected at your address. An FIR will be filed unless fees paid. Call PESCO helpline.,spam,law_enforcement_impersonation,english,no,,1,0,0,0,113,train
+221,آپ کے گھر پر بجلی کی چوری پائی گئی ہے۔ جرمانہ ادا کریں ورنہ گرفتاری ہو گی: http://pesco-fine-pk.net,spam,law_enforcement_impersonation,urdu,yes,yes,1,1,0,0,99,train
+222,Aap ki gari CCTV mein speeding karte pakri gayi. Challan Rs.5000 online bharo ya court mein hazir ho: http://challan-pk.net,spam,law_enforcement_impersonation,roman_urdu,yes,yes,1,1,0,0,123,train
+223,SUZUKI PAKISTAN: Congratulations! Your car booking Suzuki Alto has been confirmed. Delivery in 6 months.,ham,none,english,no,,1,0,0,0,104,train
+224,Apka Naya Punjab Rozgar Scheme loan approved hogaya. 5 lakh rupay. Collect documents from BOP branch.,ham,none,roman_urdu,no,,1,0,0,0,101,test
+225,آن لائن احساس پروگرام رجسٹریشن: آپ کا شناختی کارڈ اور بینک اکاؤنٹ نمبر بھیجیں: 0345-EHSAAS-PK,spam,BISP_government_scam,urdu,no,,1,0,0,1,93,train
+226,Whatsapp: You have a pending voice message from +44-7XXXXXXXXX. Play: http://whatsapp-vm-pk.net,spam,malware_distribution,english,yes,yes,1,1,0,0,95,test
+227,Award: You have been selected as the most active Zong user! Claim an iPhone 15 at: http://zong-iphone-award.net,spam,telecom_lottery_scam,english,yes,yes,1,1,0,1,111,train
+228,"آپ کو ورلڈ ہیلتھ آرگنائزیشن کی طرف سے 50,000 ڈالر کی امداد ملے گی۔ رابطہ: who.pakistan@gmail.com",spam,charity_impersonation_scam,urdu,no,,1,1,0,0,96,train
+229,"Good news! Your name has been added to the PM Kisan support list. Receive Rs.12,000 per year. Register: http://pm-kisan-pak.xyz",spam,government_impersonation,english,yes,yes,1,1,0,0,127,test
+230,Aap ke account mein error aayi hai. Apni puri banking details is form mein bharein: http://allbanks-pk-verify.net,spam,bank_phishing,roman_urdu,yes,yes,1,1,0,1,113,train
+231,Important: Your Internet Banking access has been disabled. Re-enable: http://standard-chartered-pk-login.xyz,spam,bank_phishing,english,yes,yes,1,1,0,0,108,train
+232,Your Silk Bank credit card limit has been increased. Activate new limit: http://silkbank-activate-pk.net,spam,bank_phishing,english,yes,yes,1,1,0,1,104,test
+233,"آپ کے Habib Metro بینک اکاؤنٹ میں 50,000 روپے کریڈٹ ہوئے ہیں۔ تصدیق کریں: http://habibbankl-verify.xyz",spam,bank_phishing,urdu,yes,yes,1,1,0,0,102,test
+234,PEMRA: Fake job advertisements circulating for PEMRA positions. Do not pay any fee. Official jobs at pemra.gov.pk,ham,none,english,yes,no,1,1,0,0,113,test
+235,Quetta mein ghar baithe tailoring ka kaam seekhein. Free training by Skill Development Programme KPK.,ham,none,roman_urdu,no,,1,0,0,1,101,train
+236,NTS Test Result for PPSC: Your roll number 34521 has PASSED. Scorecard at nts.org.pk,ham,none,english,yes,no,1,1,0,0,84,train
+237,Tum ne bahut mehnat ki. Allah tumhari mehnat zaroor qabool karega. Dua mein yaad rakhna.,ham,none,roman_urdu,no,,1,0,0,0,88,test
+238,آپ کو ہمارے اسپتال میں بلایا جا رہا ہے۔ آپ کی ٹیسٹ رپورٹ تیار ہے۔ براہ کرم کل صبح تشریف لائیں۔,ham,none,urdu,no,,1,0,0,0,94,test
+239,"Petrol price update: Petrol Rs.269.77, Diesel Rs.272.89 per liter from Nov 1. -OGRA Pakistan",ham,none,english,no,,1,0,0,0,92,train
+240,Scam warning: Fraudulent websites mimicking Pakistan Post are collecting delivery fees. Official site: pakpost.gov.pk,ham,none,english,yes,no,1,1,0,0,117,train
+241,Aap ko 1 lakh rupay ki scholarship mili hai. Punjab education foundation se le sakte hain. CNIC zaroori hai.,spam,educational_scam,roman_urdu,no,,1,0,0,1,108,test
+242,"آپ نے آن لائن مقابلے میں پہلی پوزیشن حاصل کی۔ 50,000 روپے کا انعام: http://online-quiz-prize.pk-win.xyz",spam,online_earning_scam,urdu,yes,yes,1,1,0,0,103,train
+243,Free course: Earn $1000 per week from Fiverr! Only 2000 Rs. Join today: http://fiverrpak-course.com,spam,educational_scam,english,yes,yes,1,1,0,1,99,train
+244,Sehat Card holder? Get free treatment at designated hospitals in KPK. Visit sehatcard.kp.gov.pk for list.,ham,none,english,yes,no,1,1,0,1,105,train
+245,Karachi Water & Sewerage Board: Your water bill of Rs.800 is due Nov 30. Pay at any bank branch.,ham,none,english,no,,1,0,0,1,96,train
+246,Interview call letter from Pakistan Navy. Report Nov 25 to PNS Karsaz Karachi with all documents.,ham,none,english,no,,1,0,0,0,97,train
+247,Aap ka Bahria University admission application accepted hai. Fee challan is attached. Pay by Nov 15.,ham,none,roman_urdu,no,,1,0,0,0,100,train
+248,"آپ کو سرکاری ملازمت کی پیشکش ہے لیکن پہلے 10,000 روپے فیس جمع کروائیں۔ رابطہ: 0323-JOB-PK",spam,job_fraud,urdu,no,,1,0,0,0,89,train
+249,"Government jobs guarantee! Pay Rs.15,000 and get Grade-17 job placement. 100% confirmed. Call: 0300-GOVT-JB",spam,job_fraud,english,no,,1,0,0,0,107,train
+250,"Sarkari naukri pakki karwa do sirf 20,000 rupay mein. Grade 16 BPS. 100% guarantee. WhatsApp: 0332-NAUKRI",spam,job_fraud,roman_urdu,no,,1,0,0,0,105,train
+251,Maulana Fazal sahab ka jalsa 15 November ko Karachi mein. Shirkaat ka aagaz dopehar 2 baje se hoga.,ham,none,roman_urdu,no,,1,0,0,0,99,train
+252,"Pakistan Stock Exchange: KSE-100 crossed 72,000 points today. Market closes at 3:30 PM.",ham,none,english,no,,1,0,0,0,87,train
+253,آج سے سرکاری چھٹی ہے۔ تمام دفاتر بند رہیں گے۔ 12 ربیع الاول مبارک,ham,none,urdu,no,,1,0,0,0,65,test
+254,WAPDA: Load shedding schedule for Faisalabad effective from tomorrow. Check at wapda.gov.pk,ham,none,english,yes,no,1,1,0,0,91,train
+255,Urgent: HBL Corporate Centre confirms your appointment for document verification tomorrow 11am.,ham,none,english,no,,1,0,0,1,95,train
+256,آپ کا Zong ڈیٹا ختم ہو گیا ہے۔ مزید خریدیں: http://myzong.com.pk/bundles,ham,none,urdu,yes,no,1,1,0,0,72,train
+257,Freeware download: Get Microsoft Office free. Activate with crack: http://ms-office-crack-pk.com,spam,malware_distribution,english,yes,yes,1,1,0,1,96,train
+258,Free VPN download for Pakistan. Bypass PTA blocked websites: http://freevpn-pk.xyz,spam,malware_distribution,english,yes,yes,1,1,0,2,82,train
+259,آپ کا کمپیوٹر وائرس سے متاثر ہے۔ ابھی اسکین کریں: http://antivirus-free-pk.net,spam,malware_distribution,urdu,yes,yes,1,1,0,0,78,test
+260,PC pe virus aa gaya hai aur sab data delete ho sakta hai. Yahan se clean karo: http://pc-clean-pakistan.com,spam,malware_distribution,roman_urdu,yes,yes,1,1,0,0,107,train
+261,Binance Pakistan: Your crypto account has unusual activity. Secure at: http://binance-pk-secure.xyz,spam,investment_fraud,english,yes,yes,1,1,0,1,99,train
+262,آپ کا cryptocurrency اکاؤنٹ ہیک ہو گیا۔ محفوظ کریں: http://crypto-secure-pak.net,spam,investment_fraud,urdu,yes,yes,1,1,0,0,80,train
+263,"Bhai, ek baar isnke zariye register karo. Referral income mili to bata dena. Link: http://mlm-income-pak.net",spam,MLM_pyramid_scam,roman_urdu,yes,yes,1,1,0,1,108,train
+264,Rozana 5000 rupay kamao. Apne 3 doston ko refer karo. Earn more: http://refer-earn-pk.com,spam,MLM_pyramid_scam,roman_urdu,yes,yes,1,1,0,0,89,test
+265,آپ کو Islamabad High Court نے طلب کیا ہے۔ پیشی کی تاریخ 20 نومبر۔ تفصیلات: http://ihc-court-notice.xyz,spam,law_enforcement_impersonation,urdu,yes,yes,1,1,0,0,102,test
+266,Notice from Supreme Court of Pakistan: Your case hearing rescheduled. Confirm attendance: http://supremecourt-pk.xyz,spam,law_enforcement_impersonation,english,yes,yes,1,1,0,0,116,train
+267,EOBI pension scam: Agar aap apni pension release karwana chahte hain to pehle 3000 rupay ki fees ada karein.,spam,BISP_government_scam,roman_urdu,no,,1,0,0,0,108,test
+268,آپ کی EOBI پنشن کی قسط رکی ہوئی ہے۔ فیس ادا کریں اور قسط حاصل کریں: 0341-EOBI-PK,spam,BISP_government_scam,urdu,no,,1,0,0,0,80,train
+269,Meezan Bank Scholarship: Aap ke bache ki fees maaf ho sakti hai. Apply: http://meezanbank-scholarship.pk,spam,educational_scam,roman_urdu,yes,yes,1,1,0,1,104,train
+270,Exciting news: Pakistan Cricket Board invites you to an exclusive fan event. Register: http://pcb-event-pk.xyz,spam,product_giveaway_scam,english,yes,yes,1,1,0,0,110,train
+271,NIC expired notice: Your CNIC expired. Renew at NADRA or face Rs. 1000 fine. Call: 0800-NADRA,ham,none,english,no,,1,0,0,2,93,train
+272,UNHCR Pakistan: Your refugee status has been updated. Visit unhcr.org/pk for details.,ham,none,english,yes,no,1,1,0,0,85,test
+273,آپ کا پاکستان کرکٹ ٹیم کا ٹکٹ بک ہو گیا۔ تفصیلات کے لیے pcb.com.pk وزٹ کریں,ham,none,urdu,yes,no,1,1,0,0,75,train
+274,Your Telenor balance of Rs.55 expires in 2 days. Recharge to maintain validity.,ham,none,english,no,,1,0,0,0,79,train
+275,Kal school mein parents teacher meeting hai dopeher 2 baje. Zaroor aana.,ham,none,roman_urdu,no,,1,0,0,0,72,train
+276,آپ کی بیٹی کو Oxford University میں داخلہ مل گیا ہے۔ مبارک ہو! IBCC,ham,none,urdu,no,,1,0,0,0,67,train
+277,Company notice: Annual performance appraisals will begin on Dec 1. Prepare your KPIs summary.,ham,none,english,no,,1,0,0,0,93,train
+278,Your NestledIn order of sofa set has been confirmed. Expected delivery in 7-10 days. Order#: NI-34221,ham,none,english,no,,1,0,0,0,101,train
+279,Discount alert: 50% off at Pizza Hut Pakistan today only. Order online at pizzahut.com.pk or call 111-PIZZA,ham,none,english,yes,no,1,1,0,0,107,train
+280,آج نئے سال کی مبارک ہو۔ اللہ ہمارے ملک پاکستان کو ترقی دے اور ہر مشکل سے بچائے۔,ham,none,urdu,no,,1,0,0,0,79,test
+281,"Apka bhai hospital mein admit hai. Doctor ne immediately 50,000 rupay manga hai. Please transfer karo.",spam,emergency_family_scam,roman_urdu,no,,1,0,0,1,102,train
+282,"آپ کی والدہ کا ایکسیڈنٹ ہوا ہے۔ ہسپتال نے 30,000 روپے ایڈوانس مانگے ہیں۔ فوری بھیجیں۔",spam,emergency_family_scam,urdu,no,,1,0,0,0,85,test
+283,My sister met with an accident in Rawalpindi. Hospital is asking for Rs.25000 advance. Can you help transfer?,spam,emergency_family_scam,english,no,,1,0,0,0,109,train
+284,Asalam o Alaikum. Main aik garib shaikh hun jo apna 5 million dollar ka inheritance bahar nikalna chahta hun. Aap ki madad chahiye.,spam,advance_fee_fraud_419,roman_urdu,no,,1,0,0,0,131,train
+285,I am a retired government official with $2 million stuck in a frozen account. I need your help and will pay 20% commission.,spam,advance_fee_fraud_419,english,no,,1,0,0,1,123,train
+286,"آپ کو کینیڈا کی حکومت نے ویزا دینے کا فیصلہ کیا ہے۔ پروسیسنگ فیس 30,000 روپے ادا کریں: 0300-VISA-CN",spam,visa_immigration_scam,urdu,no,,1,0,0,0,99,train
+287,"Canada PR visa guarantee. Pay only Rs. 80,000 and get Permanent Residency in 6 months. Contact: 0321-CANADA",spam,visa_immigration_scam,english,no,,1,0,0,0,107,train
+288,Australia student visa kisi ki help se nahi milti. Official website: immi.homeaffairs.gov.au par apply karein.,ham,none,roman_urdu,yes,no,1,0,0,0,110,test
+289,UK visa application guidelines 2024. Apply at gov.uk/apply-uk-visa. Processing time: 3-4 weeks.,ham,none,english,yes,no,1,0,0,0,95,train
+290,آپ کا سعودی عرب کا ویزا منظور ہو گیا۔ پاسپورٹ لینے کے لیے دفتر تشریف لائیں۔ Al-Falah Travel Agency,ham,none,urdu,no,,1,0,0,0,98,train
+291,Recharge offer: Get 2GB free data on recharging Rs.100 on Jazz. Offer valid till Nov 30. *117#,ham,none,english,no,,1,0,0,1,94,train
+292,Your Foodpanda voucher code RAMADAN20 gives you 20% off on your next order. Valid till month end.,ham,none,english,no,,1,0,0,0,97,test
+293,Kal university ka closed day hai. Administrative notice. -Dean Office FAST-NUCES,ham,none,roman_urdu,no,,1,0,0,0,80,train
+294,BISP 8171: Apna CNIC no send karein pata karne ke liye ke aap BISP ki beneficiary hain ya nahi.,ham,none,roman_urdu,no,,1,0,0,2,95,train
+295,آپ کا Ehsaas پروگرام رجسٹریشن مکمل ہو گئی۔ مزید معلومات: 8171 پر SMS کریں,ham,none,urdu,no,,1,0,0,1,73,train
+296,National Savings Pakistan: Certificate profit rate has been revised. Visit savings.gov.pk for new rates.,ham,none,english,yes,no,1,1,0,0,104,train
+297,Tum ne class test mein full marks hasil kiye hain. Well done! Math teacher ka salam,ham,none,roman_urdu,no,,1,0,0,0,83,train
+298,آپ کی گھریلو ملازمہ کی تنخواہ کا وقت آ گیا ہے۔ براہ کرم ادائیگی کریں۔,ham,none,urdu,no,,1,0,0,0,69,train
+299,Police complaint received. Your FIR # 1234/2024 registered at Gulberg Police Station. Ref: Punjab Police,ham,none,english,no,,1,0,0,0,104,train
+300,Medical emergency helpline: Rescue 1122 available 24/7 in Punjab. Save this number.,ham,none,english,no,,1,0,0,0,83,train
+301,BISP khushkhabri! Aap ki 50000 rupay ki qist jari ho chuki hai. Hasil karne ke liye 0345-1695127 par rabta karein.,spam,BISP_government_scam,roman_urdu,no,,496,0,1,1,114,train
+302,Mubarak ho! Aap ne Jeeto Pakistan se 100000 ka inaam jeeta hai. Rana Mazhar se rabta karein: 0301-8303174,spam,telecom_lottery_scam,roman_urdu,no,,504,0,1,2,105,train
+303,"Kal university band hai, barish ki wajah se.",ham,none,roman_urdu,no,no,424,0,0,1,44,train
+304,Alert: Suspicious login detected on your Standard Chartered app. Click to verify identity: http://verify-account.info/302,spam,bank_phishing,english,yes,yes,83,1,0,2,121,test
+305,"Dear customer, your bill of 4606 is due on 25th. Pay now to avoid late fee.",ham,none,english,no,no,412,0,0,0,75,train
+306,Your order from Daraz has been shipped. Track here: https://www.wikipedia.org,ham,none,english,yes,no,417,1,0,0,77,train
+307,"Congratulations! You have won a Toyota Corolla in the Telenor Lucky Draw. To claim, call 0312-1211467",spam,telecom_lottery_scam,english,no,,127,0,1,2,101,train
+308,"Please send me the report by EOD. Thanks, Iqbal.",ham,none,english,no,no,33,0,0,0,48,train
+309,"Bhai mein hospital mein hun, mera balance khatam ho gaya hai. Please 100000 ka easyload kardein is number pe: 0312-5736661",spam,easyload_scam,roman_urdu,no,,451,0,1,0,122,train
+310,Meeting at 3 PM in the office. Please be on time.,ham,none,english,no,no,388,0,0,0,49,train
+311,Alert: Suspicious login detected on your HBL app. Click to verify identity: http://bit.ly/claim-pkr/228,spam,bank_phishing,english,yes,yes,65,1,0,2,103,train
+312,"Please send me the report by EOD. Thanks, Sana.",ham,none,english,no,no,23,0,0,0,47,train
+313,"Congratulations! You have won a Toyota Corolla in the Zong Lucky Draw. To claim, call 0312-8659259",spam,telecom_lottery_scam,english,no,,135,0,1,2,98,train
+314,"Amazon Part-time Job: Earn 5,000 to 10,000 daily from home. Join now via WhatsApp: http://bit.ly/claim-pkr/193",spam,job_fraud,english,yes,yes,500,1,0,0,110,train
+315,Ghar bethay paisay kamayein. 3 ghantay kaam karein aur 3000 rozana payein. Details: http://secure-login-pk.com/374,spam,job_fraud,roman_urdu,yes,yes,509,1,0,0,114,test
+316,Ammi ne kaha hai ke dahi le ana wapsi pe.,ham,none,roman_urdu,no,no,405,0,0,0,41,test
+317,Jazz Weekly Super Offer: 10GB for Rs. 250. Dial *777# to subscribe.,ham,none,english,no,no,400,0,0,0,67,train
+318,Your OTP for Bank Alfalah transaction is 373073. Do not share it with anyone.,ham,none,english,no,no,45,0,0,2,77,test
+319,Your OTP for Allied Bank transaction is 275520. Do not share it with anyone.,ham,none,english,no,no,53,0,0,2,76,test
+320,"Your Sadapay account limit has expired. To upgrade and keep using services, click http://prize-claim.online/462",spam,mobile_wallet_phishing,english,yes,yes,128,1,0,3,111,train
+321,"Please send me the report by EOD. Thanks, Zain.",ham,none,english,no,no,34,0,0,0,47,train
+322,"Salam, kaisay ho? Kal milte hain Peshawar mein.",ham,none,roman_urdu,no,no,44,0,0,0,47,train
+323,"Dear MCB Customer, your account has been temporarily disabled for security. Reactivate now: http://verify-account.info/571",spam,bank_phishing,english,yes,yes,74,1,0,1,122,train
+324,"Your JazzCash account limit has expired. To upgrade and keep using services, click http://secure-login-pk.com/359",spam,mobile_wallet_phishing,english,yes,yes,111,1,0,4,113,train
+325,"Salam, kaisay ho? Kal milte hain Islamabad mein.",ham,none,roman_urdu,no,no,42,0,0,0,48,train
+326,Ramadan Mubarak to you and your family!,ham,none,english,no,no,395,0,0,0,39,train
+327,Ehsaas Program: Aap ko 25000 ki imdad di ja rahi hai. Abhi call karein 0345-4064427.,spam,BISP_government_scam,urdu,no,,502,0,1,1,84,test
+328,Your OTP for HBL transaction is 496164. Do not share it with anyone.,ham,none,english,no,no,55,0,0,1,68,test
+329,"Salam, kaisay ho? Kal milte hain Rawalpindi mein.",ham,none,roman_urdu,no,no,38,0,0,0,49,train
+330,Your OTP for Meezan Bank transaction is 773508. Do not share it with anyone.,ham,none,english,no,no,51,0,0,2,76,train
+331,"Please send me the report by EOD. Thanks, Ahmed.",ham,none,english,no,no,23,0,0,0,48,train
+332,"Salam, kaisay ho? Kal milte hain Gujranwala mein.",ham,none,roman_urdu,no,no,51,0,0,0,49,train
+333,"Dear Standard Chartered Customer, your account has been temporarily disabled for security. Reactivate now: http://verify-account.info/868",spam,bank_phishing,english,yes,yes,71,1,0,1,137,train
+334,"Dear Bank Alfalah Customer, your account has been temporarily disabled for security. Reactivate now: http://bank-update.xyz/375",spam,bank_phishing,english,yes,yes,73,1,0,2,127,test
+335,Alert: Suspicious login detected on your UBL app. Click to verify identity: http://bank-update.xyz/707,spam,bank_phishing,english,yes,yes,78,1,0,2,102,train
+336,"Dear Allied Bank Customer, your account has been temporarily disabled for security. Reactivate now: http://secure-login-pk.com/288",spam,bank_phishing,english,yes,yes,61,1,0,2,130,test
+337,"Your EasyPaisa account limit has expired. To upgrade and keep using services, click http://secure-login-pk.com/136",spam,mobile_wallet_phishing,english,yes,yes,114,1,0,4,114,train
+338,"Congratulations! You have won a Toyota Corolla in the Ufone Lucky Draw. To claim, call 0333-8199360",spam,telecom_lottery_scam,english,no,,115,0,1,2,99,train
+339,"Your Nayapay account limit has expired. To upgrade and keep using services, click http://secure-login-pk.com/805",spam,mobile_wallet_phishing,english,yes,yes,126,1,0,3,112,train
+340,"Salam, kaisay ho? Kal milte hain Faisalabad mein.",ham,none,roman_urdu,no,no,45,0,0,0,49,train
+341,Alert: Suspicious login detected on your Meezan Bank app. Click to verify identity: http://verify-account.info/722,spam,bank_phishing,english,yes,yes,59,1,0,3,114,train
+342,"Congratulations! You have won a Toyota Corolla in the Jazz Lucky Draw. To claim, call 0345-3856722",spam,telecom_lottery_scam,english,no,,107,0,1,2,98,test
+343,"Salam, kaisay ho? Kal milte hain Quetta mein.",ham,none,roman_urdu,no,no,36,0,0,0,45,train
+344,"Please send me the report by EOD. Thanks, Raza.",ham,none,english,no,no,24,0,0,0,47,train
+345,"Dear UBL Customer, your account has been temporarily disabled for security. Reactivate now: http://verify-account.info/257",spam,bank_phishing,english,yes,yes,79,1,0,1,122,train
+346,"Dear Meezan Bank Customer, your account has been temporarily disabled for security. Reactivate now: http://verify-account.info/318",spam,bank_phishing,english,yes,yes,65,1,0,2,130,train
+347,"Salam, kaisay ho? Kal milte hain Sialkot mein.",ham,none,roman_urdu,no,no,39,0,0,0,46,train
+348,"Salam, kaisay ho? Kal milte hain Multan mein.",ham,none,roman_urdu,no,no,37,0,0,0,45,train
+349,"Please send me the report by EOD. Thanks, Fatima.",ham,none,english,no,no,27,0,0,0,49,test
+350,Alert: Suspicious login detected on your Bank Alfalah app. Click to verify identity: http://bank-update.xyz/844,spam,bank_phishing,english,yes,yes,78,1,0,3,111,train
+351,"Please send me the report by EOD. Thanks, Ayesha.",ham,none,english,no,no,31,0,0,0,49,train
+352,"Please send me the report by EOD. Thanks, Bilal.",ham,none,english,no,no,32,0,0,0,48,train
+353,Alert: Suspicious login detected on your MCB app. Click to verify identity: http://secure-login-pk.com/668,spam,bank_phishing,english,yes,yes,73,1,0,2,106,train
+354,"Please send me the report by EOD. Thanks, Hamza.",ham,none,english,no,no,23,0,0,0,48,train
+355,Your OTP for Standard Chartered transaction is 336062. Do not share it with anyone.,ham,none,english,no,no,55,0,0,1,83,train
+356,Alert: Suspicious login detected on your Allied Bank app. Click to verify identity: http://verify-account.info/338,spam,bank_phishing,english,yes,yes,72,1,0,3,114,train
+357,"Please send me the report by EOD. Thanks, Ali.",ham,none,english,no,no,31,0,0,0,46,test
+358,"Salam, kaisay ho? Kal milte hain Karachi mein.",ham,none,roman_urdu,no,no,45,0,0,0,46,train
+359,"Please send me the report by EOD. Thanks, Siddique.",ham,none,english,no,no,29,0,0,0,51,train
+360,Your OTP for UBL transaction is 881397. Do not share it with anyone.,ham,none,english,no,no,58,0,0,1,68,train
+361,"Please send me the report by EOD. Thanks, Usman.",ham,none,english,no,no,23,0,0,0,48,test
+362,Your OTP for MCB transaction is 821187. Do not share it with anyone.,ham,none,english,no,no,69,0,0,1,68,train
+363,"Dear HBL Customer, your account has been temporarily disabled for security. Reactivate now: http://prize-claim.online/227",spam,bank_phishing,english,yes,yes,63,1,0,1,121,test
+364,"Please send me the report by EOD. Thanks, Umar.",ham,none,english,no,no,30,0,0,0,47,train
+365,"Please send me the report by EOD. Thanks, Muhammad.",ham,none,english,no,no,24,0,0,0,51,test
+366,"Please send me the report by EOD. Thanks, Khan.",ham,none,english,no,no,25,0,0,0,47,train
+367,"Please send me the report by EOD. Thanks, Hassan.",ham,none,english,no,no,27,0,0,0,49,test
+368,"Salam, kaisay ho? Kal milte hain Lahore mein.",ham,none,roman_urdu,no,no,38,0,0,0,45,test

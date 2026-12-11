@@ -1,0 +1,41 @@
+class,term,weight
+ham,at,2.7004
+ham,available,2.0479
+ham,nov,1.8027
+ham,nov num,1.8027
+ham,order,1.621
+ham,kal,1.5768
+ham,lahore,1.3335
+ham,karachi,1.2756
+ham,university,1.2706
+ham,confirmed,1.27
+ham,apply at,1.2664
+ham,report,1.2644
+ham,sms,1.2547
+ham,for,1.2102
+ham,by,1.2076
+ham,ہو گئی,1.2057
+ham,bill,1.1979
+ham,کا,1.187
+ham,on,1.1649
+ham,visit,1.1585
+spam,urltoken,2.9659
+spam,rupay,1.7948
+spam,کریں urltoken,1.7894
+spam,job,1.6838
+spam,num rupay,1.647
+spam,phonetoken,1.6241
+spam,address,1.6031
+spam,of pakistan,1.585
+spam,an,1.5374
+spam,help,1.4634
+spam,verify,1.4465
+spam,hai,1.4304
+spam,آپ کو,1.3349
+spam,account,1.3099
+spam,نے,1.298
+spam,روپے,1.2662
+spam,alert your,1.2559
+spam,claim,1.2519
+spam,ادا,1.2242
+spam,confirm,1.2218

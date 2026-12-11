@@ -1,0 +1,25 @@
+model,eval,actual,predicted,count
+Logistic Regression,test (held-out),ham,ham,28
+Logistic Regression,test (held-out),ham,spam,9
+Logistic Regression,test (held-out),spam,ham,3
+Logistic Regression,test (held-out),spam,spam,34
+Logistic Regression,roman urdu (binary),ham,ham,406
+Logistic Regression,roman urdu (binary),ham,scam,189
+Logistic Regression,roman urdu (binary),scam,ham,24
+Logistic Regression,roman urdu (binary),scam,scam,381
+Linear SVM,test (held-out),ham,ham,28
+Linear SVM,test (held-out),ham,spam,9
+Linear SVM,test (held-out),spam,ham,2
+Linear SVM,test (held-out),spam,spam,35
+Linear SVM,roman urdu (binary),ham,ham,418
+Linear SVM,roman urdu (binary),ham,scam,177
+Linear SVM,roman urdu (binary),scam,ham,37
+Linear SVM,roman urdu (binary),scam,scam,368
+Random Forest,test (held-out),ham,ham,28
+Random Forest,test (held-out),ham,spam,9
+Random Forest,test (held-out),spam,ham,4
+Random Forest,test (held-out),spam,spam,33
+Random Forest,roman urdu (binary),ham,ham,589
+Random Forest,roman urdu (binary),ham,scam,6
+Random Forest,roman urdu (binary),scam,ham,176
+Random Forest,roman urdu (binary),scam,scam,229

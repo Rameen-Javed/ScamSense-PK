@@ -1,0 +1,5 @@
+dataset,label,count
+Mendeley SMS (cleaned),ham,183
+Mendeley SMS (cleaned),spam,185
+Roman Urdu,ham,595
+Roman Urdu,scam,405

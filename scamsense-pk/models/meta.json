@@ -1,0 +1,13 @@
+{
+  "best_by_cv": "Linear SVM",
+  "classes": [
+    "ham",
+    "spam"
+  ],
+  "cv_f1_macro": {
+    "Logistic Regression": 0.897983959768187,
+    "Linear SVM": 0.9081896228657704,
+    "Random Forest": 0.8502317197894204
+  },
+  "seed": 42
+}

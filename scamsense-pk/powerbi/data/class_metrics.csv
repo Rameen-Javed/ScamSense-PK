@@ -1,0 +1,13 @@
+model,eval,class,precision,recall,f1,support
+Logistic Regression,test (held-out),ham,0.9032,0.7568,0.8235,37
+Logistic Regression,test (held-out),spam,0.7907,0.9189,0.85,37
+Logistic Regression,roman urdu (binary),ham,0.9442,0.6824,0.7922,595
+Logistic Regression,roman urdu (binary),scam,0.6684,0.9407,0.7815,405
+Linear SVM,test (held-out),ham,0.9333,0.7568,0.8358,37
+Linear SVM,test (held-out),spam,0.7955,0.9459,0.8642,37
+Linear SVM,roman urdu (binary),ham,0.9187,0.7025,0.7962,595
+Linear SVM,roman urdu (binary),scam,0.6752,0.9086,0.7747,405
+Random Forest,test (held-out),ham,0.875,0.7568,0.8116,37
+Random Forest,test (held-out),spam,0.7857,0.8919,0.8354,37
+Random Forest,roman urdu (binary),ham,0.7699,0.9899,0.8662,595
+Random Forest,roman urdu (binary),scam,0.9745,0.5654,0.7156,405
