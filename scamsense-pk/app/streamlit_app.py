@@ -1,12 +1,13 @@
 """ScamSense PK - paste an SMS / WhatsApp message and see if it looks like a scam.
 Run:  streamlit run app/streamlit_app.py
 """
-import html, json, sys
+import html, json, re, sys
 from pathlib import Path
 
 import joblib
 import streamlit as st
 import streamlit.components.v1 as components
+import plotly.express as px
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
@@ -129,6 +130,128 @@ def chips(items, cls=""):
     return "".join(f'<span class="chip {cls}">{html.escape(i)}</span>' for i in items)
 
 
+def show_detailed_analysis(message):
+    """Display charts calculated from the latest submitted message only."""
+    text = message.lower()
+
+    # Count selected suspicious terms. These are indicators, not proof of fraud.
+    indicator_keywords = {
+        "Prize / reward": ["prize", "won", "winner", "reward", "lucky draw", "congratulations", "claim"],
+        "Personal information": ["cnic", "otp", "pin", "password", "verify your account", "personal details"],
+        "Urgency": ["urgent", "immediately", "today", "expires", "limited time", "act now", "immediately"],
+        "Payment request": ["send money", "transfer money", "payment", "pay now", "fee", "deposit"],
+    }
+
+    indicator_counts = {}
+    for category, keywords in indicator_keywords.items():
+        count = 0
+        for keyword in keywords:
+            # Count whole terms/phrases, case-insensitively.
+            pattern = r"(?<!\w)" + re.escape(keyword) + r"(?!\w)"
+            count += len(re.findall(pattern, text))
+        indicator_counts[category] = count
+
+    urls = URL_RE.findall(message)
+    phone_numbers = PHONE_RE.findall(message)
+    indicator_counts["Links"] = len(urls)
+    indicator_counts["Phone numbers"] = len(phone_numbers)
+
+    # Message characteristics
+    words = message.split()
+    uppercase_words = [word for word in words if word.isalpha() and word.isupper()]
+    numbers = re.findall(r"\d+", message)
+    special_characters = re.findall(r"[^a-zA-Z0-9\s]", message)
+    pattern_data = {
+        "Total words": len(words),
+        "Uppercase words": len(uppercase_words),
+        "Numbers": len(numbers),
+        "Special characters": len(special_characters),
+        "URLs": len(urls),
+    }
+
+    with st.expander("📊 View Detailed Analysis", expanded=False):
+        st.markdown("### 🔍 Suspicious Indicator Breakdown")
+        st.caption("Selected suspicious words and patterns found in this submitted message.")
+
+        found_indicators = {k: v for k, v in indicator_counts.items() if v > 0}
+        if found_indicators:
+            fig1 = px.bar(
+                x=list(found_indicators.values()),
+                y=list(found_indicators.keys()),
+                orientation="h",
+                labels={"x": "Occurrences", "y": "Indicator"},
+                color=list(found_indicators.values()),
+                color_continuous_scale=["#7439E8", "#EC477B"],
+            )
+            fig1.update_layout(
+                template="plotly_dark", height=320, showlegend=False,
+                coloraxis_showscale=False,
+                paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
+                margin=dict(l=10, r=25, t=15, b=25),
+                font=dict(
+    family="Inter",
+    size=13,
+    color="#FFFFFF"
+),
+
+xaxis=dict(
+    title_font=dict(color="#FFFFFF"),
+    tickfont=dict(color="#FFFFFF")
+),
+
+yaxis=dict(
+    title_font=dict(color="#FFFFFF"),
+    tickfont=dict(color="#FFFFFF")
+),
+                
+            )
+            fig1.update_traces(text=list(found_indicators.values()), textposition="outside",textfont=dict(
+    color="#FFFFFF",
+    size=13
+))
+            st.plotly_chart(fig1, use_container_width=True, config={"displayModeBar": False})
+        else:
+            st.success("No indicators from this selected list were detected.")
+
+        st.markdown("---")
+        st.markdown("### 📝 Message Pattern Analysis")
+        st.caption("Basic text characteristics of the submitted message.")
+        fig2 = px.bar(
+            x=list(pattern_data.values()),
+            y=list(pattern_data.keys()),
+            orientation="h",
+            labels={"x": "Count", "y": "Message characteristic"},
+            color=list(pattern_data.values()),
+            color_continuous_scale=["#7439E8", "#25C6DA"],
+        )
+        fig2.update_layout(
+            template="plotly_dark", height=320, showlegend=False,
+            coloraxis_showscale=False,
+            paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
+            margin=dict(l=10, r=25, t=15, b=25),
+            font=dict(
+    family="Inter",
+    size=13,
+    color="#FFFFFF"
+),
+
+xaxis=dict(
+    title_font=dict(color="#FFFFFF"),
+    tickfont=dict(color="#FFFFFF")
+),
+
+yaxis=dict(
+    title_font=dict(color="#FFFFFF"),
+    tickfont=dict(color="#FFFFFF")
+),
+        )
+        fig2.update_traces(text=list(pattern_data.values()), textposition="outside",textfont=dict(
+    color="#FFFFFF",
+    size=13
+))
+        st.plotly_chart(fig2, use_container_width=True, config={"displayModeBar": False})
+
+
 st.markdown(CSS, unsafe_allow_html=True)
 try:  # cosmetic glow/shockwave effects; the app still works if this API changes in a future Streamlit
     components.html(FX, height=0)
@@ -150,36 +273,63 @@ msg = st.text_area("Message text", value=SAMPLES[pick], height=150, max_chars=MA
                    placeholder="Paste the suspicious message here…")
 go = st.button("🔍  Check message")
 
+if "analysis_result" not in st.session_state:
+    st.session_state.analysis_result = None
+
 if go:
     if not msg.strip():
         st.warning("Please paste a message first.")
+        st.session_state.analysis_result = None
     elif len(clean_text(msg)) < 3:
         st.warning("That message is too short or has no readable text.")
+        st.session_state.analysis_result = None
     else:
         label, conf, _ = predict_with_conf(model, [msg])
-        lab = label[0]
-        head, col, glow, emo = LOOK.get(lab, LOOK["spam"])
-        pct = int(round(conf[0] * 100))
-        hits = keyword_hits(clean_text(msg))
-        has_url, has_ph = bool(URL_RE.search(msg)), bool(PHONE_RE.search(msg))
-        scam = lab != "ham"
-        signals = (chips([f"🔗 Link found" if has_url else "No link"], "" if has_url else "ok")
-                   + chips(["📞 Phone number found" if has_ph else "No phone number"], "" if has_ph else "ok"))
-        tips = ('<div class="tips"><b>What to do:</b> don\'t click links or reply. Never share your OTP, PIN or CNIC — banks, '
-                'JazzCash and Easypaisa never ask for them. Report to FIA Cybercrime (1991) or your telecom provider.</div>') if scam else ""
-        st.markdown(f"""
-        <div class="result" style="--c:{col};--g:{glow}">
-          <div class="row">
-            <div class="ring" style="--p:{pct}"><span>{pct}%</span></div>
-            <div><div class="verdict">{emo} {head}</div>
-            <div class="sub">Model confidence · {html.escape(model_name)}</div></div>
-          </div>
-          <div class="sect">Suspicious words</div>
-          <div class="chips">{chips(hits) if hits else chips(["none found"], "ok")}</div>
-          <div class="sect">Other signals</div>
-          <div class="chips">{signals}</div>
-          {tips}
-        </div>""", unsafe_allow_html=True)
+        st.session_state.analysis_result = {
+            "message": msg,
+            "label": label[0],
+            "confidence": float(conf[0]),
+            "model_name": model_name,
+            "hits": keyword_hits(clean_text(msg)),
+            "has_url": bool(URL_RE.search(msg)),
+            "has_phone": bool(PHONE_RE.search(msg)),
+        }
+
+# Keep the latest result visible when Streamlit reruns (for example, when
+# the user opens the detailed-analysis expander).
+result = st.session_state.analysis_result
+if result:
+    lab = result["label"]
+    head, col, glow, emo = LOOK.get(lab, LOOK["spam"])
+    pct = int(round(result["confidence"] * 100))
+    hits = result["hits"]
+    has_url = result["has_url"]
+    has_ph = result["has_phone"]
+    scam = lab != "ham"
+    signals = (
+        chips(["🔗 Link found" if has_url else "No link"], "" if has_url else "ok")
+        + chips(["📞 Phone number found" if has_ph else "No phone number"], "" if has_ph else "ok")
+    )
+    tips = (
+        '<div class="tips"><b>What to do:</b> don\'t click links or reply. Never share your OTP, PIN or CNIC — banks, '
+        'JazzCash and Easypaisa never ask for them. Report to FIA Cybercrime (1991) or your telecom provider.</div>'
+    ) if scam else ""
+
+    st.markdown(f"""
+    <div class="result" style="--c:{col};--g:{glow}">
+      <div class="row">
+        <div class="ring" style="--p:{pct}"><span>{pct}%</span></div>
+        <div><div class="verdict">{emo} {head}</div>
+        <div class="sub">Model confidence · {html.escape(result['model_name'])}</div></div>
+      </div>
+      <div class="sect">Suspicious words</div>
+      <div class="chips">{chips(hits) if hits else chips(["none found"], "ok")}</div>
+      <div class="sect">Other signals</div>
+      <div class="chips">{signals}</div>
+      {tips}
+    </div>""", unsafe_allow_html=True)
+
+    show_detailed_analysis(result["message"])
 
 st.markdown('<div class="foot">ScamSense PK · Air University Kamra · A warning aid, not a guarantee — always double-check with your bank.</div>',
             unsafe_allow_html=True)

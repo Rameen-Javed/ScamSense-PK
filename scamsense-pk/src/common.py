@@ -14,7 +14,7 @@ SUSPICIOUS = [
     "otp", "pin", "cnic", "password", "verify", "blocked", "suspend", "suspended", "expire", "expired",
     "urgent", "immediately", "click", "link", "claim", "prize", "winner", "won", "lottery", "reward",
     "jazzcash", "easypaisa", "bank", "account", "bisp", "ehsaas", "benazir", "free",
-    "inaam", "inam", "jeet", "jeeta", "raqam", "band", "fori", "shanakhti", "tasdeeq", "karen",
+    "inaam", "inam", "jeet", "jeeta", "raqam", "band", "fori", "shanakhti", "tasdeeq", "call karen", " khushkhabri", "Jeeto Pakistan",
 ]
 
 
